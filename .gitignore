@@ -1,0 +1,17 @@
+# Compilados
+out/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.project
+*.classpath
+
+# Librerías (se descargan aparte)
+lib/*.jar
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
